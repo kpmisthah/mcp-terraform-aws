@@ -1,0 +1,25 @@
+node_modules/
+dist/
+
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Terraform working state — recreated on demand, may contain sensitive plan data
+terraform-workspace/.terraform/
+terraform-workspace/.terraform.lock.hcl
+terraform-workspace/terraform.tfstate
+terraform-workspace/terraform.tfstate.backup
+terraform-workspace/tfplan
+terraform-workspace/main.tf.json
+terraform-workspace/intent.json
+
+# Audit log — runtime artifact
+audit.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.log
